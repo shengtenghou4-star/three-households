@@ -1,0 +1,9 @@
+{
+  "slug": "three-households",
+  "check": "rcEntry",
+  "files": {
+    ".hf/README.md": "README.md",
+    "LICENSE": "LICENSE",
+    "docs/index.html": "index.html"
+  }
+}
