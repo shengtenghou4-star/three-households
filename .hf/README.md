@@ -7,13 +7,13 @@ sdk: static
 app_file: index.html
 license: mit
 language: [zh, en, ja, ko, fr, es, de, pt, ru, ar]
-short_description: Simulate 90 days with three households and replay their stories
+short_description: Replay 90 days in the lives of three households
 pinned: false
 ---
 
 # Three Households · 众生引擎
 
-Simulate 90 days with three households and replay their stories. Enter seed 419 to begin, compare a different world, then replay. This fictional model covers food, labor and household decisions.
+Replay 90 days in the lives of three households. Enter seed 419 to begin, compare a different world, then replay. This fictional model covers food, labor and household decisions.
 
 [Source and issues](https://github.com/shengtenghou4-star/three-households)
 
